@@ -1,0 +1,11 @@
+node_modules/
+task2-app/node_modules/
+task2-app/dist/
+task2-app/coverage/
+dist/
+coverage/
+.env
+.env.local
+.env.*.local
+*.log
+
